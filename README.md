@@ -1,0 +1,2 @@
+# -SHOX_EDU_bot
+SHOX_QUIZ.BOT
